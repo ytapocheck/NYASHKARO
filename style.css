@@ -1,0 +1,110 @@
+/* Устанавливаем базовый шрифт и убираем отступы */
+body {
+   /* Убираем шапку/подвал и центрируем контент */
+   /* Устанавливаем базовый шрифт и убираем отступы */
+body {
+    /* ИЗМЕНЕНО: Используем Times New Roman, затем Times, затем любой шрифт с засечками */
+    font-family: "Times New Roman", Times, serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7e6f9; /* Очень светло-розово-фиолетовый фон */
+    color: #4a0e4a; /* Темный фиолетовый текст */
+    font-family: "Times New Roman", Times, serif;
+}
+/* ... остальной код style.css остается прежним ... */
+    
+    /* ... остальной код в <style> не меняем ... */
+}
+
+/* Стили для шапки сайта */
+header {
+    background: #a858aa; /* Средний фиолетовый */
+    color: white;
+    padding: 1em 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 0.5em;
+}
+
+/* Стили для навигации */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffb6c1; /* Светло-розовый при наведении */
+}
+
+/* Стили для основного контента */
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Стили для секций */
+section {
+    background: #fff; /* Белый фон для секций, чтобы текст был контрастным */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Стили для подвала */
+footer {
+    text-align: center;
+    padding: 1em 0;
+    background: #6a0572; /* Темно-фиолетовый для подвала */
+    color: white;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #ffb6c1; /* Светло-розовый для ссылок в подвале */
+    text-decoration: none;
+}
+/* --- Стили для Галереи --- */
+
+.gallery {
+    display: grid;
+    /* Создаем 3 колонки одинаковой ширины */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px; /* Расстояние между картинками */
+    padding-top: 10px;
+}
+
+.gallery-item {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05); /* Легкое увеличение при наведении */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px; /* Фиксированная высота для превью */
+    object-fit: cover; /* Обрезает изображение, чтобы оно поместилось в рамку */
+    display: block;
+}
+/* Навигация */
+    .controls {
+        text-align: center;
+        margin-top: 20px; /* Добавляем отступ сверху, чтобы отделить от книги */
+        /* Удаляем position: absolute; */
+    }
+
+    /* ... остальные стили для кнопок остаются прежними ... */
